@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html>
+  <head><title>Első projekt</title></head>
+  <body>
+    <h1>Szia, GitHub!</h1>
+  </body>
+</html>
